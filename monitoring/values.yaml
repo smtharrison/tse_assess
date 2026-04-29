@@ -1,0 +1,12 @@
+kube-prometheus-stack:
+  prometheus:
+    prometheusSpec:
+      serviceMonitorSelectorNilUsesHelmValues: false
+      ruleSelectorNilUsesHelmValues: false
+  grafana:
+    enabled: true
+    defaultDashboardsEnabled: true
+    sidecar:
+      dashboards:
+        enabled: true
+        searchNamespace: ALL
